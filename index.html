@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SideBar</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+
+
+  <i class="fa-solid fa-bars-staggered fa-2x sideBarOpen" id="sideBarOpen"></i>
+
+  <aside class="sideBar" id="sideBar">
+    <i class="fa-solid fa-xmark fa-2x sideBarClose" id="sideBarClose"></i>
+    <ul>
+      <li><a href="javascript:;">html</a></li>
+      <li><a href="javascript:;">css </a></li>
+      <li><a href="javascript:;">bootstrap</a></li>
+      <li><a href="javascript:;">javascript</a></li>
+      <li><a href="javascript:;">angular </a></li>
+    </ul>
+  </aside>
+<div class="overlay" id="overlay"></div>
+  <div class="container mt-3">
+    <div class="row col-md-8 offset-md-2 section">HTML</div>
+    <div class="row col-md-8 offset-md-2 section">CSS</div>
+    <div class="row col-md-8 offset-md-2 section">BOOTSTRAP</div>
+    <div class="row col-md-8 offset-md-2 section">JAVASCRIPT</div>
+    <div class="row col-md-8 offset-md-2 section">ANGULAR</div>
+  </div>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+
+</html>

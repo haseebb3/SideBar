@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.sideBarOpen {
+  position: absolute;
+  top: 20px;
+  left: 100px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  user-select: none;
+}
+.sideBar .sideBarClose {
+  color: white;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  transition: 0.1s linear;
+  cursor: pointer;
+}
+.sideBarClose:active {
+  transform: rotate(90deg);
+}
+.sideBarOpen:active {
+  transform: scale(1.3);
+}
+.sideBar {
+  z-index: 10;
+  width: 200px;
+  height: 100vh;
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: -250px;
+  transition: all 0.5s linear;
+  user-select: none;
+  box-shadow: 5px 2px 20px rgb(35, 34, 34);
+  border-radius: 0 5px 5px 0;
+}
+.sideBar.active {
+  left: 0;
+}
+
+.sideBar ul {
+  position: absolute;
+  top: 20%;
+  left: 25%;
+}
+
+.sideBar ul li {
+  margin-bottom: 15px;
+  list-style: none;
+}
+.sideBar ul li a {
+  list-style: none;
+  color: white;
+  text-decoration: underline;
+  text-transform: capitalize;
+}
+
+.sideBar ul li a:hover {
+  color: blue;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2;
+  cursor: pointer;
+  display: none;
+}
+
+.overlay.active {
+  display: block;
+}
+.section {
+  border: 1px solid grey;
+  height: 70vh;
+  background-color: aliceblue;
+  margin-bottom: 10px;
+}
