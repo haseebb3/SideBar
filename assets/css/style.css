@@ -34,7 +34,7 @@
   position: fixed;
   top: 0;
   left: -250px;
-  transition: all 0.5s linear;
+  transition: all 0.3s linear;
   user-select: none;
   box-shadow: 5px 2px 20px rgb(35, 34, 34);
   border-radius: 0 5px 5px 0;
